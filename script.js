@@ -13,14 +13,14 @@
       copied: 'Zelle number copied: 303-500-4122',
       copyFailed: 'Zelle number: 303-500-4122',
       linkCopied: 'Link copied',
-      shareText: 'Notary services, DMV help, certified translations and web development in Denver, CO'
+      shareText: 'Notary, DMV paperwork and certified translations in Denver, in English or Spanish. By appointment only.'
     },
     es: {
       title: 'David Quintana — Servicios Quintana LLC',
       copied: 'Número de Zelle copiado: 303-500-4122',
       copyFailed: 'Número de Zelle: 303-500-4122',
       linkCopied: 'Enlace copiado',
-      shareText: 'Servicios de Notaría, ayuda con el DMV, traducciones certificadas y desarrollo web en Denver, CO'
+      shareText: 'Servicios de Notaría, trámites del DMV y traducciones certificadas en Denver, en inglés o español. Solo con cita previa.'
     }
   };
 
